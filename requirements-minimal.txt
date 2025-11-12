@@ -1,0 +1,27 @@
+# Minimal requirements to get the API running
+# Use this if you're having issues with the full requirements.txt
+
+# Core FastAPI
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+python-multipart>=0.0.12
+
+# Database
+sqlalchemy>=2.0.36
+alembic>=1.14.0
+
+# For PostgreSQL (if this fails, try without it first)
+psycopg2-binary>=2.9.10
+
+# Data validation
+pydantic>=2.10.0
+pydantic-settings>=2.6.0
+
+# HTTP client
+httpx>=0.28.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# AWS S3 (optional - only if you need file uploads)
+boto3>=1.35.0
